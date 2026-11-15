@@ -7,5 +7,5 @@
 <p align="center">
   Website of Tangent Consulting, an independent AI and engineering advisory based in Paris.
   <br />
-  <a href="https://tangent-bice.vercel.app">tangent-bice.vercel.app</a>
+  <a href="www.tangent-agency.com">www.tangent-agency.com</a>
 </p>
