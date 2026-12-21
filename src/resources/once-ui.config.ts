@@ -1,3 +1,4 @@
+import { interviewPaths } from "@/contexts/language";
 import type {
   DataStyleConfig,
   DisplayConfig,
@@ -14,7 +15,7 @@ import type {
 import { getContent } from "./content";
 
 // Important: should match the domain address
-const baseURL: string = "https://tangent-bice.vercel.app";
+const baseURL: string = "https://tangent-agency.com";
 
 const routes: RoutesConfig = {
   "/": true,
@@ -24,6 +25,8 @@ const routes: RoutesConfig = {
   "/services": false,
   "/about-me": false,
   "/contact": true,
+  [interviewPaths.en]: true,
+  [interviewPaths.fr]: true,
 };
 
 const display: DisplayConfig = {

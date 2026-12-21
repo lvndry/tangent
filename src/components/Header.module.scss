@@ -72,7 +72,15 @@
 }
 
 @media (max-width: 900px) {
-  .link {
+  .right {
+    gap: 14px;
+  }
+
+  .link.services {
+    font-size: var(--step-small);
+  }
+
+  .link:not(.services) {
     display: none;
   }
 }

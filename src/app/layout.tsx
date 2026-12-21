@@ -1,87 +1,24 @@
 import classNames from "classnames";
-import { cookies, headers } from "next/headers";
+import { requestLanguages } from "@/contexts/requestLanguage";
 import Script from "next/script";
 
 import { Footer, Header, Providers, RouteGuard } from "@/components";
-import {
-  baseURL,
-  dataStyle,
-  fonts,
-  sameAs,
-  schema,
-  SEO_KEYWORDS,
-  style,
-} from "@/resources";
+import { baseURL, dataStyle, fonts, sameAs, schema, SEO_KEYWORDS, style } from "@/resources";
 import { getContent } from "@/resources/content";
-import { resolveLanguage } from "@/contexts/language";
-import { Column, Flex, Meta, Schema } from "@once-ui-system/core";
+import { Column, Flex, Schema } from "@once-ui-system/core";
 
 import "@/resources/custom.css";
 import "@once-ui-system/core/css/styles.css";
 import "@once-ui-system/core/css/tokens.css";
 
-export async function generateMetadata() {
-  const contentFr = getContent("fr");
-  const url = `${baseURL}${contentFr.home.path}`;
-  const imageUrl = contentFr.home.image
-    ? `${baseURL}${contentFr.home.image}`
-    : `${baseURL}/api/og/generate?title=${encodeURIComponent(contentFr.home.title)}`;
-
-  const baseMetadata = Meta.generate({
-    title: contentFr.home.title,
-    description: contentFr.home.description,
-    baseURL: baseURL,
-    path: contentFr.home.path,
-    image: contentFr.home.image,
-  });
-
-  return {
-    ...baseMetadata,
-    alternates: {
-      canonical: url,
-      languages: {
-        fr: url,
-        "fr-FR": url,
-        en: url,
-        "en-US": url,
-      },
-    },
-    twitter: {
-      card: "summary_large_image",
-      title: contentFr.home.title,
-      description: contentFr.home.description,
-      images: [imageUrl],
-    },
-    openGraph: {
-      ...baseMetadata.openGraph,
-      url: url,
-      type: "website",
-      siteName: schema.name,
-      locale: "fr_FR",
-      alternateLocale: "en_US",
-      images: [
-        {
-          url: imageUrl,
-          width: 1200,
-          height: 630,
-          alt: contentFr.home.title,
-        },
-      ],
-    },
-    keywords: SEO_KEYWORDS,
-  };
-}
+export const metadata = { keywords: [...SEO_KEYWORDS] };
 
 export default async function RootLayout({
   children,
 }: Readonly<{
   children: React.ReactNode;
 }>) {
-  const [cookieStore, headerStore] = await Promise.all([cookies(), headers()]);
-  const language = resolveLanguage(
-    cookieStore.get("language")?.value,
-    headerStore.get("accept-language"),
-  );
+  const { language, preferred } = await requestLanguages();
 
   return (
     <Flex
@@ -145,7 +82,7 @@ export default async function RootLayout({
           }}
         />
       </head>
-      <Providers initialLanguage={language}>
+      <Providers initialLanguage={preferred}>
         <Column
           as="body"
           fillWidth
@@ -159,7 +96,7 @@ export default async function RootLayout({
             baseURL={baseURL}
             path="/"
             title={schema.name}
-            description={schema.description}
+            description={getContent(language).home.description}
             sameAs={[sameAs.linkedin].filter(Boolean)}
           />
           <Header />

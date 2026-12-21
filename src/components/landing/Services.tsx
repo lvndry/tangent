@@ -1,5 +1,7 @@
 "use client";
 
+import Link from "next/link";
+import { interviewPaths } from "@/contexts/language";
 import { useState } from "react";
 
 import { useLanguage } from "@/contexts/LanguageContext";
@@ -24,6 +26,25 @@ export function Services() {
       <Reveal as="h2" className={styles.heading}>
         {copy.title}
       </Reveal>
+      <div className={styles.offers}>
+        {copy.offers.map((offer, index) => (
+          <Reveal className={styles.offer} key={offer.id} index={index}>
+            <h3 className={styles.subhead}>{offer.title}</h3>
+            <strong>{offer.price}</strong>
+            <p>{offer.text}</p>
+            {offer.id === "interviews" ? (
+              <Link className={styles.textLink} href={interviewPaths[language]}>
+                {offer.action} →
+              </Link>
+            ) : (
+              <a className={styles.textLink} href={buildMailLink(offer.title)}>
+                {offer.action} →
+              </a>
+            )}
+          </Reveal>
+        ))}
+      </div>
+      <p className={styles.offerTerms}>{copy.terms}</p>
       {copy.subsections.map((subsection, subsectionIndex) => {
         const selectedKey = selectedBySubsection[subsectionIndex];
         const select = (key: string) =>
