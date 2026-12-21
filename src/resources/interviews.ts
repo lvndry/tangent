@@ -9,16 +9,12 @@ export const interviews = {
     heading: "Technical interviews",
     intro:
       "You have a shortlist. I’ll help you see how each candidate handles the problems they’ll face on the job.",
-    bio: "I’m Landry Monga, a founding engineer based in Paris. I interview software and AI engineers worldwide, in English or French. You get a written assessment within two business days of each interview.",
+    bio: "I interview software and AI engineers worldwide, in English or French. You get a written assessment within two business days of each interview.",
     singlePrice: "€390 excl. VAT",
     rolePrice: "€1,290 excl. VAT",
     terms: "per candidate · 60 minutes · Remote",
     book: "Book an intro call",
-    sample: "See a sample assessment (PDF)",
-    pdf: "/samples/technical-interview.pdf",
     question: "What can you learn in an hour?",
-    exercise:
-      "Your payment provider times out. Two workers retry the same order. How would the candidate prevent a duplicate charge, test their fix and find payments that never went through?",
     evidence:
       "I tailor the exercise to your role. The report shows what the candidate did independently, where they needed a prompt and what remains uncertain. You also get a question to ask at the next interview.",
     agencies: "For recruitment agencies",
@@ -50,18 +46,14 @@ export const interviews = {
     heading: "Entretiens techniques",
     intro:
       "Vous avez retenu plusieurs profils. Je vous aide à comprendre comment chaque personne aborde les problèmes qu’elle rencontrera dans le poste.",
-    bio: "Je suis Landry Monga, ingénieur fondateur basé à Paris. Je mène des entretiens en français ou en anglais pour des postes en développement logiciel et en IA, partout dans le monde. Vous recevez une synthèse écrite sous deux jours ouvrés après chaque entretien.",
+    bio: "Je mène des entretiens en français ou en anglais pour des postes en développement logiciel et en IA, partout dans le monde. Vous recevez une synthèse écrite sous deux jours ouvrés après chaque entretien.",
     singlePrice: "390 € HT",
     rolePrice: "1 290 € HT",
     terms: "par personne · 60 minutes · À distance",
     book: "Prendre rendez-vous",
-    sample: "Voir un exemple de synthèse (PDF)",
-    pdf: "/samples/entretien-technique.pdf",
     question: "Que peut-on apprendre en une heure ?",
-    exercise:
-      "Le prestataire de paiement ne répond plus. Deux processus relancent la même commande. Comment la personne évite-t-elle un double débit ? Comment teste-t-elle sa solution et repère-t-elle les paiements restés en attente ?",
     evidence:
-      "J’adapte le cas au poste. La synthèse précise ce que la personne a résolu seule, les points qui ont demandé une relance et ce qui reste à confirmer. Je propose aussi une question pour le prochain entretien.",
+      "J’adapte l’exercice au poste. La synthèse précise ce que la personne a résolu seule, les points qui ont demandé une relance et ce qui reste à confirmer. Je propose aussi une question pour le prochain entretien.",
     agencies: "Pour les cabinets de recrutement",
     agencyText:
       "Vous gardez la relation client. Je mène l’entretien technique et vous remets une synthèse à partager avec votre client. Nous convenons des critères et de la façon de présenter mon rôle aux candidats. Pour des besoins réguliers, parlons des tarifs dégressifs.",

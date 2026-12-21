@@ -25,9 +25,6 @@ export function Interviews({ language }: { language: Language }) {
               {copy.book}
               <span className={styles.arrow}>→</span>
             </a>
-            <a className={styles.textLink} href={copy.pdf}>
-              {copy.sample}
-            </a>
           </div>
         </div>
       </section>
@@ -35,9 +32,8 @@ export function Interviews({ language }: { language: Language }) {
         <Reveal as="h2" className={styles.heading}>
           {copy.question}
         </Reveal>
-        <Reveal>
-          <p className={page.lead}>{copy.exercise}</p>
-          <p>{copy.evidence}</p>
+        <Reveal as="p" className={page.lead}>
+          {copy.evidence}
         </Reveal>
       </section>
       <section className={page.row}>
