@@ -11,3 +11,13 @@ export function resolveLanguage(
   }
   return acceptLanguage?.toLowerCase().startsWith("fr") ? "fr" : "en";
 }
+
+export const interviewPaths = {
+  en: "/services/technical-interviews",
+  fr: "/services/entretiens-techniques",
+} as const;
+
+export function interviewLanguage(path: string) {
+  if (path === interviewPaths.en) return "en";
+  if (path === interviewPaths.fr) return "fr";
+}

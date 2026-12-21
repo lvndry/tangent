@@ -104,6 +104,9 @@ export function ContactForm() {
               }}
             >
               <option value="">{t.serviceOptions.select}</option>
+              <option value="technical-interviews">{t.serviceOptions.interviews}</option>
+              <option value="ai-workshop">{t.serviceOptions.workshop}</option>
+              <option value="private-ai-pilot">{t.serviceOptions.pilot}</option>
               <option value="ai-strategy">{t.serviceOptions.strategy}</option>
               <option value="build-integrate">{t.serviceOptions.build}</option>
               <option value="private-ai">{t.serviceOptions.infrastructure}</option>
@@ -145,7 +148,7 @@ export function ContactForm() {
 
           {submitStatus === "error" && (
             <Text variant="body-default-m" onBackground="accent-weak">
-              {t.error}
+              {t.error} <a href={`mailto:${content.person.email}`}>{content.person.email}</a>
             </Text>
           )}
 

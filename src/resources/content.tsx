@@ -14,10 +14,10 @@ const translations = {
     },
     home: {
       label: "Home",
-      title: "Tangent Consulting - Independent AI & Engineering Advisory",
+      title: "Tangent | Technical interviews, AI workshops and private AI",
       description:
-        "Independent AI advisor for leadership teams: decide where AI pays off, build it properly, keep your data private, and train your teams.",
-      headline: <>Build AI that works in the real world.</>,
+        "Independent technical interviews, hands-on AI coding workshops and private AI pilots for startups, recruitment agencies and engineering teams worldwide.",
+      headline: <>Build better software. Hire better engineers.</>,
       subline: (
         <>
           I help startups and engineering teams design, deploy and optimize AI systems, and make
@@ -112,13 +112,13 @@ const translations = {
           bio: (
             <>
               Founding engineer at a defense startup, where my work spans AI, software
-              development, on-prem deployment and governance. I'm a practicing AI engineer: I built my
+              development, on-prem deployment and governance. I’m a practicing AI engineer. I built my
               own open-source agent harness, I serve my own models with vLLM on my own
               GPU, and every system I ship comes with logs, tracing and dashboards.
-              I've worked with highly sensitive data and I know how to run data
+              I’ve worked with highly sensitive data and I know how to run data
               governance that holds up in production. Before that I worked at startups
               backed by Y Combinator and Sequoia, and at a unicorn, so I know what it
-              takes to make a small engineering team work, and how to build one that's
+              takes to make a small engineering team work, and how to build one that’s
               a winner.
             </>
           ),
@@ -156,10 +156,13 @@ const translations = {
           name: "Your name",
           email: "your.email@company.com",
           phone: "+33 6 12 34 56 78",
-          message: "Tell me what is stuck...",
+          message: "Tell me about your role or project…",
         },
         serviceOptions: {
           select: "Select a service",
+          interviews: "Technical interviews",
+          workshop: "AI coding workshop",
+          pilot: "Private AI pilot",
           strategy: "AI strategy",
           build: "Build and integrate",
           infrastructure: "Private AI",
@@ -174,19 +177,45 @@ const translations = {
         "services": "Services",
         "about": "About",
         "contact": "Contact",
-        "home": "Tangent home"
+        "home": "Tangent home",
+        "interviews": "Technical interviews"
       },
       "hero": {
-        "sentence": "Your AI works in the demo. I get it working every day.",
-        "cta": "Book a free intro call"
+        "sentence": "Build better software. Hire better engineers.",
+        "detail": "Independent engineering and AI support for startups, recruiters and technical teams. Remote worldwide, in English or French.",
+        "cta": "Book a call"
       },
       "services": {
         "title": "What I do",
-        "placeholder": "Pick what is stuck. I will show what I do about it.",
+        "offers": [
+          {
+            "id": "interviews",
+            "title": "Technical interviews",
+            "price": "From €390 per candidate",
+            "text": "I run a 60-minute interview tailored to your software or AI role. You get a written assessment within two business days.",
+            "action": "See the interview process"
+          },
+          {
+            "id": "workshop",
+            "title": "AI coding workshop",
+            "price": "€990 per team",
+            "text": "Up to six developers take a real ticket from issue to tested code with Claude Code, Cursor or Codex. A remote half-day with a review checklist and a follow-up call.",
+            "action": "Plan a workshop"
+          },
+          {
+            "id": "pilot",
+            "title": "Private AI pilot",
+            "price": "€3,500 per pilot",
+            "text": "Test a private assistant on one document collection with up to five users. I deploy it on your compatible server and evaluate its answers in ten business days.",
+            "action": "Discuss a pilot"
+          }
+        ],
+        "terms": "Prices exclude VAT. The pilot starts after technical validation and access. Hardware and production rollout are separate.",
+        "placeholder": "Select a topic to see how I can help.",
         "action": "Talk about this",
         "mailSubject": "Intro call",
         "mailGreeting": "Hello Landry,",
-        "mailTopic": "What is stuck",
+        "mailTopic": "I’d like to discuss",
         "subsections": [
           {
             "title": "AI",
@@ -271,10 +300,6 @@ const translations = {
                     "text": "Senior technical judgment a few days a month, without a full-time hire."
                   },
                   {
-                    "name": "Hiring engineers",
-                    "text": "Help interviewing and choosing the right engineers."
-                  },
-                  {
                     "name": "Reviewing your team",
                     "text": "An honest review of your tech and your team, with what to fix first."
                   },
@@ -336,12 +361,12 @@ const translations = {
       },
       "contact": {
         "pageTitle": "Contact",
-        "pageLede": "Tell me what is stuck and I will reply.",
-        "ask": "Write to me about what is stuck.",
+        "pageLede": "Tell me about the role or project you have in mind.",
+        "ask": "Hiring an engineer or planning an AI project?",
         "cta": "Book a free intro call",
         "form": "Or send a message",
         "languages": "English and French",
-        "mailBody": "Hello Landry,\n\nHere is what is stuck:\n"
+        "mailBody": "Hello Landry,\n\nHere’s what I’d like to discuss.\n"
       },
       "footer": {
         "servicesTitle": "Services",
@@ -366,10 +391,10 @@ const translations = {
     },
     home: {
       label: "Accueil",
-      title: "Tangent Consulting - Conseil indépendant en IA et ingénierie",
+      title: "Tangent | Entretiens techniques, ateliers IA et IA privée",
       description:
-        "Conseil indépendant en IA pour les équipes dirigeantes : décider où l'IA rapporte, la construire proprement, garder vos données privées et former vos équipes.",
-      headline: <>Construisez une IA qui fonctionne dans le monde réel.</>,
+        "Entretiens techniques, ateliers de développement avec l’IA et pilotes d’IA privée pour les startups, cabinets de recrutement et équipes techniques du monde entier.",
+      headline: <>Développez de meilleurs logiciels. Recrutez les bons ingénieurs.</>,
       subline: (
         <>
           J&apos;aide les startups et les équipes d&apos;ingénierie à concevoir, déployer et
@@ -525,10 +550,13 @@ const translations = {
           name: "Votre nom",
           email: "votre.email@entreprise.com",
           phone: "+33 6 12 34 56 78",
-          message: "Dites-moi ce qui bloque...",
+          message: "Décrivez le poste ou votre projet…",
         },
         serviceOptions: {
           select: "Sélectionner un service",
+          interviews: "Entretiens techniques",
+          workshop: "Atelier de développement avec l’IA",
+          pilot: "Pilote d’IA privée",
           strategy: "Stratégie IA",
           build: "Construire et intégrer",
           infrastructure: "IA privée",
@@ -543,19 +571,45 @@ const translations = {
         "services": "Services",
         "about": "À propos",
         "contact": "Contact",
-        "home": "Accueil Tangent"
+        "home": "Accueil Tangent",
+        "interviews": "Entretiens techniques"
       },
       "hero": {
-        "sentence": "Votre IA fonctionne en démo. Je la fais fonctionner tous les jours.",
-        "cta": "Réserver un appel gratuit"
+        "sentence": "Développez de meilleurs logiciels. Recrutez les bons ingénieurs.",
+        "detail": "Ingénierie et IA pour startups, cabinets de recrutement et équipes techniques. Partout dans le monde, en français ou en anglais.",
+        "cta": "Parlons-en"
       },
       "services": {
         "title": "Ce que je fais",
-        "placeholder": "Choisissez ce qui bloque. Je vous montre ce que je fais.",
+        "offers": [
+          {
+            "id": "interviews",
+            "title": "Entretiens techniques",
+            "price": "Dès 390 € HT par personne",
+            "text": "Je mène un entretien de 60 minutes adapté à votre poste en développement logiciel ou en IA. Vous recevez une synthèse écrite sous deux jours ouvrés.",
+            "action": "Voir le déroulement"
+          },
+          {
+            "id": "workshop",
+            "title": "Atelier de développement avec l’IA",
+            "price": "990 € HT par équipe",
+            "text": "En une demi-journée à distance, jusqu’à six développeurs traitent un vrai ticket avec Claude Code, Cursor ou Codex. Tests, grille de revue et appel de suivi inclus.",
+            "action": "Préparer un atelier"
+          },
+          {
+            "id": "pilot",
+            "title": "Pilote d’IA privée",
+            "price": "3 500 € HT par pilote",
+            "text": "J’installe un assistant sur votre serveur compatible et j’évalue ses réponses en dix jours ouvrés. Jusqu’à cinq personnes peuvent l’essayer sur un corpus de documents.",
+            "action": "Parler du pilote"
+          }
+        ],
+        "terms": "Le pilote démarre après validation technique et mise à disposition des accès. Matériel et mise en production en sus.",
+        "placeholder": "Choisissez un sujet pour voir comment je peux vous aider.",
         "action": "En parler",
         "mailSubject": "Appel d'introduction",
         "mailGreeting": "Bonjour Landry,",
-        "mailTopic": "Ce qui bloque",
+        "mailTopic": "Sujet de ma demande",
         "subsections": [
           {
             "title": "IA",
@@ -640,10 +694,6 @@ const translations = {
                     "text": "Un regard technique senior quelques jours par mois, sans embauche à temps plein."
                   },
                   {
-                    "name": "Recruter des ingénieurs",
-                    "text": "De l'aide pour interviewer et choisir les bons ingénieurs."
-                  },
-                  {
                     "name": "Auditer votre équipe",
                     "text": "Un audit honnête de votre tech et de votre équipe, avec ce qu'il faut corriger d'abord."
                   },
@@ -705,12 +755,12 @@ const translations = {
       },
       "contact": {
         "pageTitle": "Contact",
-        "pageLede": "Dites-moi ce qui bloque et je vous réponds.",
-        "ask": "Écrivez-moi pour dire ce qui bloque.",
+        "pageLede": "Parlez-moi du poste à pourvoir ou de votre projet.",
+        "ask": "Un recrutement ou un projet IA en vue ?",
         "cta": "Réserver un appel gratuit",
         "form": "Ou envoyez un message",
         "languages": "Anglais et français",
-        "mailBody": "Bonjour Landry,\n\nVoici ce qui bloque :\n"
+        "mailBody": "Bonjour Landry,\n\nVoici le sujet de ma demande.\n"
       },
       "footer": {
         "servicesTitle": "Services",

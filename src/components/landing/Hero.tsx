@@ -43,6 +43,7 @@ export function Hero() {
     <section className={styles.hero} id="top">
       <div className={styles.heroCopy}>
         <Reveal as="p">{copy.sentence}</Reveal>
+        <Reveal as="p" className={styles.heroDetail}>{copy.detail}</Reveal>
         <Reveal index={1}>
           <a className={styles.action} href={content.about.calendar.link}>
             {copy.cta}

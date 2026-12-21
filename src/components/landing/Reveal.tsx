@@ -1,6 +1,6 @@
 "use client";
 
-import { createElement, type CSSProperties, type ReactNode, useEffect, useRef } from "react";
+import { type CSSProperties, type ReactNode, useCallback } from "react";
 
 type RevealTag = "div" | "h2" | "h3" | "p";
 
@@ -12,10 +12,8 @@ type RevealProps = {
 };
 
 export function Reveal({ as = "div", index = 0, className = "", children }: RevealProps) {
-  const elementRef = useRef<HTMLElement>(null);
-
-  useEffect(() => {
-    const element = elementRef.current;
+  const Tag = as;
+  const observe = useCallback((element: HTMLElement | null) => {
     if (!element) return;
 
     const observer = new IntersectionObserver(
@@ -33,13 +31,13 @@ export function Reveal({ as = "div", index = 0, className = "", children }: Reve
     return () => observer.disconnect();
   }, []);
 
-  return createElement(
-    as,
-    {
-      ref: elementRef,
-      className: `reveal ${className}`.trim(),
-      style: { "--index": index } as CSSProperties,
-    },
-    children,
+  return (
+    <Tag
+      ref={observe}
+      className={`reveal ${className}`.trim()}
+      style={{ "--index": index } as CSSProperties}
+    >
+      {children}
+    </Tag>
   );
 }

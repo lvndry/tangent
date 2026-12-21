@@ -49,7 +49,7 @@
 .hero {
   position: relative;
   height: 100svh;
-  min-height: 620px;
+  min-height: max(620px, calc(22vw + 390px));
   overflow: hidden;
 }
 
@@ -399,6 +399,10 @@
     margin: 0;
   }
 
+  .hero {
+    min-height: 620px;
+  }
+
   .heroWord {
     writing-mode: vertical-rl;
     font-stretch: 100%;
@@ -406,7 +410,7 @@
     left: auto;
     right: 0;
     bottom: auto;
-    top: 0;
+    top: 76px;
     line-height: 0.85;
     letter-spacing: -0.02em;
     transform-origin: 100% 50%;
@@ -505,4 +509,71 @@
   font-size: var(--step-lead);
   line-height: 1.25;
   max-width: 30ch;
+}
+
+.root a.textLink {
+  color: var(--accent);
+  text-decoration: underline;
+  text-underline-offset: 0.22em;
+}
+
+.root a.textLink:hover {
+  text-decoration-thickness: 2px;
+}
+
+.heroCopy .heroDetail {
+  margin-top: -12px;
+  font-size: var(--step-body);
+  line-height: 1.4;
+  color: var(--soft);
+}
+
+.offers {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 48px;
+  margin-top: 56px;
+}
+
+.offer {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.offer strong {
+  margin-top: 12px;
+  font-weight: 600;
+}
+
+.offer p {
+  margin: 12px 0 24px;
+  max-width: 40ch;
+  color: var(--soft);
+}
+
+.offer a {
+  margin-top: auto;
+}
+
+.offerTerms {
+  color: var(--soft);
+  font-size: var(--step-small);
+  margin: 40px 0 0;
+}
+
+@media (max-width: 900px) {
+  .offers {
+    grid-template-columns: 1fr;
+    margin-top: 40px;
+  }
+
+  .heroCopy .heroDetail {
+    font-size: 15px;
+  }
+
+  .heroCopy .action {
+    font-size: 16px;
+    padding: 12px;
+  }
 }

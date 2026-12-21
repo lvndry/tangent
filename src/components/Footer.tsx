@@ -1,5 +1,7 @@
 "use client";
 
+import Link from "next/link";
+import { interviewPaths } from "@/contexts/language";
 import { useLanguage } from "@/contexts/LanguageContext";
 import { elsewhereLinks, getContent } from "@/resources/content";
 import styles from "./Footer.module.scss";
@@ -18,6 +20,8 @@ export function Footer() {
       <div className={styles.columns}>
         <div className={styles.column}>
           <b className={styles.title}>{copy.servicesTitle}</b>
+          <Link href={interviewPaths[language]}>{content.translations.landing.nav.interviews}</Link>
+          <br />
           {serviceNames.map((name) => (
             <span key={name}>
               {name}
