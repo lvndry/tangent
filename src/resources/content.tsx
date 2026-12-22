@@ -192,7 +192,7 @@ const translations = {
             "id": "interviews",
             "title": "Technical interviews",
             "price": "From €390 per candidate",
-            "text": "I run a 60-minute interview tailored to your software or AI role. You get a written assessment within two business days.",
+            "text": "We define the profile together. I design and conduct the interviews, then send you a written report on each candidate within two business days.",
             "action": "See the interview process"
           },
           {
@@ -586,7 +586,7 @@ const translations = {
             "id": "interviews",
             "title": "Entretiens techniques",
             "price": "Dès 390 € HT par personne",
-            "text": "Je mène un entretien de 60 minutes adapté à votre poste en développement logiciel ou en IA. Vous recevez une synthèse écrite sous deux jours ouvrés.",
+            "text": "Nous définissons ensemble le profil recherché. Je prépare et mène les entretiens, puis vous remets un rapport par candidat sous deux jours ouvrés.",
             "action": "Voir le déroulement"
           },
           {
