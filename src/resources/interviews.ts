@@ -22,7 +22,7 @@ export const interviews = {
       "We clarify what matters most to your client before you present a shortlist. I interview the candidates and give you a report you can share with your client. You manage the client relationship. Ask about volume pricing for ongoing searches.",
     teams: "For founders and engineering teams",
     teamText:
-      "I assess everyone against the same criteria so you can compare candidates fairly. Each report explains the strengths I observed, the gaps I found and what still needs checking. Your team makes the hiring decision.",
+      "Hiring your first engineers? I can run the first technical interview for each candidate, even if you have no engineering team yet. I use the same criteria for everyone and report on strengths, gaps and what to verify next. You decide whom to hire.",
     pricing: "Pricing",
     single: "One candidate",
     singleText:
@@ -59,7 +59,7 @@ export const interviews = {
       "Nous clarifions les priorités de votre client avant que vous lui présentiez votre sélection. Je mène les entretiens et vous remets un rapport à lui transmettre. Vous gardez la relation client. Pour des besoins réguliers, parlons des tarifs dégressifs.",
     teams: "Pour les fondateurs et les équipes techniques",
     teamText:
-      "J’évalue chaque personne selon les mêmes critères pour vous permettre de comparer les candidatures. Chaque rapport détaille les points forts observés, les écarts par rapport au poste et les éléments qui restent à vérifier. La décision vous revient.",
+      "Vous recrutez vos premiers ingénieurs ? Même si vous n’avez pas encore d’équipe technique, je peux mener le premier entretien technique de chaque candidat. J’applique les mêmes critères à tous et je détaille les points forts, les écarts et les éléments à vérifier. La décision vous revient.",
     pricing: "Deux formules",
     single: "Un entretien",
     singleText:
